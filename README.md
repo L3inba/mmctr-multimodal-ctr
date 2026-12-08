@@ -82,7 +82,3 @@ Le notebook produit `item_info_ours.parquet` (embeddings), `ctr_best.pt` (poids 
 │   └── mmctr_task1_task2.ipynb
 └── assets/
 ```
-
-## Limites
-
-Une seule graine aléatoire par expérience, et la contribution propre des embeddings de la Tâche 1 n'a pas été comparée à d'autres embeddings.
