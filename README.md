@@ -78,7 +78,6 @@ Le notebook produit `item_info_ours.parquet` (embeddings), `ctr_best.pt` (poids 
 ```
 .
 ├── README.md
-├── LICENSE
 ├── notebooks/
 │   └── mmctr_task1_task2.ipynb
 └── assets/
@@ -87,15 +86,3 @@ Le notebook produit `item_info_ours.parquet` (embeddings), `ctr_best.pt` (poids 
 ## Limites
 
 Une seule graine aléatoire par expérience, et la contribution propre des embeddings de la Tâche 1 n'a pas été comparée à d'autres embeddings.
-
-## Références
-
-- Challenge MM-CTR, EReL@MIR Workshop (WWW 2025) : [https://erel-mir.github.io/challenge/mmctr-track2/](https://erel-mir.github.io/challenge/mmctr-track2/)
-- Y. Ni et al. *A Content-Driven Micro-Video Recommendation Dataset at Scale* (MicroLens), arXiv:2309.15379.
-- R. Wang et al. *DCN V2*, WWW 2021.
-- A. van den Oord et al. *Representation Learning with Contrastive Predictive Coding* (InfoNCE), arXiv:1807.03748.
-- A. Vaswani et al. *Attention Is All You Need*, arXiv:1706.03762.
-
-## Licence
-
-MIT.
